@@ -1,0 +1,40 @@
+{
+  "name": "bit-ai-chatbot",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "test": "playwright test",
+    "scrape": "ts-node --compiler-options {\"module\":\"CommonJS\"} scripts/build-index.ts"
+  },
+  "dependencies": {
+    "next": "14.2.3",
+    "react": "18.2.0",
+    "react-dom": "18.2.0",
+    "typescript": "^5.2.2",
+    "tailwindcss": "^3.3.5",
+    "postcss": "^8.4.28",
+    "autoprefixer": "^10.4.16",
+    "zustand": "^4.4.0",
+    "react-hook-form": "^7.43.1",
+    "cheerio": "^1.0.0-rc.12",
+    "got": "^12.1.0",
+    "wink-bm25-text-search": "^2.0.1",
+    "@xenova/transformers": "^2.4.1",
+    "pino": "^8.16.0",
+    "nodemailer": "^6.9.4",
+    "zod": "^3.22.2"
+  },
+  "devDependencies": {
+    "@types/node": "^20.5.9",
+    "@types/react": "^18.2.21",
+    "playwright": "^1.37.1",
+    "@playwright/test": "^1.37.1",
+    "ts-node": "^10.9.1",
+    "eslint": "8.50.0",
+    "eslint-config-next": "14.2.3",
+    "prettier": "3.0.0"
+  }
+}
